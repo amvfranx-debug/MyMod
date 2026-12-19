@@ -21,4 +21,4 @@ Original HeroPack for **Fisk's Superheroes 2.4.0** on **Minecraft 1.7.10 (Forge)
 
 ## Notes
 
-The suit and web textures are simple placeholders and can be replaced with your own.
+The original 128×128 Gwen Stacy skin is used without recoloring or resizing. The suit includes a simple slim model for the arms and legs; the web textures are original placeholders.

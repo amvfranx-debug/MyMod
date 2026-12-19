@@ -1,3 +1,4 @@
 Gwen Stacy / Spider-Woman HeroPack
 Original HeroPack content created for personal use.
-Textures are generated placeholders.
+Suit texture: user-provided Gwen Stacy skin, used unchanged.
+Slim limb models and web textures are original placeholders.
