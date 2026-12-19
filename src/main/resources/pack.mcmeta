@@ -1,0 +1,14 @@
+{
+  "pack": {
+    "id": "spider_woman",
+    "description": "Gwen Stacy / Spider-Woman addon",
+    "pack_format": 8,
+    "version": "${version}"
+  },
+  "dependencies": {
+    "common": {
+      "minecraft": ">=1.20.1",
+      "palladium": ">=4.5.10"
+    }
+  }
+}
