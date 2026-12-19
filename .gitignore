@@ -1,0 +1,11 @@
+.gradle/
+build/
+run/
+out/
+target/
+.idea/
+.settings/
+.classpath
+.project
+*.iml
+.DS_Store
