@@ -1,0 +1,24 @@
+# Gwen Stacy / Spider-Woman HeroPack
+
+Original HeroPack for **Fisk's Superheroes 2.4.0** on **Minecraft 1.7.10 (Forge)**.
+
+## Installation
+
+1. Install Fisk's Superheroes 2.4.0.
+2. Put `gwen-stacy-heropack.zip` into `.minecraft/fiskheroes` (create the folder if needed). Do not extract the ZIP.
+3. Start the game, open **Options → HeroPacks** and enable the pack.
+4. Select the Gwen Stacy suit in the Suit Database, or use:
+
+   ```text
+   /suit gwen:gwen_stacy
+   ```
+
+## Web-swinging
+
+1. Enable web-swinging with ability key **3**.
+2. Right-click to fire a web.
+3. Left-click to break the web and keep your momentum.
+
+## Notes
+
+The suit and web textures are simple placeholders and can be replaced with your own.
