@@ -25,4 +25,4 @@ The Gwen Stacy suit is available as a Suit Fabricator node. Its recipe uses 16 s
 
 ## Notes
 
-The original 128×128 Gwen Stacy skin is used without recoloring or resizing. The suit includes a simple slim model for the arms and legs; the web textures are original placeholders.
+The original 128×128 Gwen Stacy skin is retained unchanged. A 64×64 render copy is derived from it for Fisk 1.7.10 UV compatibility, without recoloring. The suit includes a simple slim model for the arms and legs; item icons are derived from the same skin, and the web textures are original placeholders.

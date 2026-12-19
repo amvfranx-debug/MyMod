@@ -1,12 +1,12 @@
 extend("fiskheroes:hero_basic");
 loadTextures({
-    "layer1": "gwen:gwen_stacy_layer1",
-    "layer2": "gwen:gwen_stacy_layer2",
+    "layer1": "gwen:gwen_stacy_render",
+    "layer2": "gwen:gwen_stacy_render",
     "web_small": "gwen:web/gwen_web",
     "web_large": "gwen:web/gwen_web_24",
     "web_rope": "gwen:web/gwen_web_rope",
     "web_rope_base": "gwen:web/gwen_web",
-    "slim": "gwen:gwen_stacy_layer1"
+    "slim": "gwen:gwen_stacy_render"
 });
 
 var utils = implement("fiskheroes:external/utils");
@@ -19,7 +19,7 @@ function init(renderer) {
     parent.init(renderer);
     renderer.showModel("CHESTPLATE", "body");
     renderer.showModel("LEGGINGS", "body");
-    renderer.showModel("BOOTS", []);
+    renderer.showModel("BOOTS");
 }
 
 function initEffects(renderer) {
