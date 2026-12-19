@@ -1,0 +1,5 @@
+Gwen Stacy / Spider-Woman HeroPack
+Original HeroPack content created for personal use.
+Suit texture: user-provided Gwen Stacy skin; the original 128×128 file is retained unchanged.
+A 64×64 render copy and item icons are derived from that skin for Fisk 1.7.10 UV compatibility.
+Slim limb models and web textures are original placeholders.
