@@ -7,11 +7,15 @@ Original HeroPack for **Fisk's Superheroes 2.4.0** on **Minecraft 1.7.10 (Forge)
 1. Install Fisk's Superheroes 2.4.0.
 2. Put `gwen-stacy-heropack.zip` into `.minecraft/fiskheroes` (create the folder if needed). Do not extract the ZIP.
 3. Start the game, open **Options → HeroPacks** and enable the pack.
-4. Select the Gwen Stacy suit in the Suit Database, or use:
+4. Select the Gwen Stacy suit in the Suit Database, or equip it immediately with:
 
    ```text
-   /suit gwen:gwen_stacy
+   /suit {Id:"gwen:gwen_stacy",Equip:true,Force:true}
    ```
+
+## Suit Fabricator
+
+The Gwen Stacy suit is available as a Suit Fabricator node. Its recipe uses 16 string, 8 cobwebs, and 4 leather.
 
 ## Web-swinging
 

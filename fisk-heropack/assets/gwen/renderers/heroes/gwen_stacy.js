@@ -19,7 +19,7 @@ function init(renderer) {
     parent.init(renderer);
     renderer.showModel("CHESTPLATE", "body");
     renderer.showModel("LEGGINGS", "body");
-    renderer.showModel("BOOTS");
+    renderer.showModel("BOOTS", []);
 }
 
 function initEffects(renderer) {

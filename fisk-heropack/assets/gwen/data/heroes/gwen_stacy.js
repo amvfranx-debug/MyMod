@@ -3,10 +3,10 @@ function init(hero) {
     hero.setVersion("Spider-Woman");
     hero.setTier(7);
 
-    hero.setHelmet("Mask");
-    hero.setChestplate("Shirt");
-    hero.setLeggings("Pants");
-    hero.setBoots("Boots");
+    hero.setHelmet("item.superhero_armor.piece.mask");
+    hero.setChestplate("item.superhero_armor.piece.chestpiece");
+    hero.setLeggings("item.superhero_armor.piece.pants");
+    hero.setBoots("item.superhero_armor.piece.boots");
 
     hero.addPowers("fiskheroes:spider_physiology", "fiskheroes:web_shooters");
 
