@@ -1,0 +1,26 @@
+{
+  "name": {
+    "translate": "power.spider_woman.gwen_stacy"
+  },
+  "icon": "minecraft:string",
+  "abilities": {
+    "flight": {
+      "type": "palladium:attribute_modifier",
+      "attribute": "palladium:flight_speed",
+      "list_index": 0,
+      "amount": 0.7
+    },
+    "flight_flexibility": {
+      "type": "palladium:attribute_modifier",
+      "attribute": "palladium:flight_flexibility",
+      "hidden": true,
+      "amount": 5
+    },
+    "heroic_flight_type": {
+      "type": "palladium:attribute_modifier",
+      "attribute": "palladium:heroic_flight_type",
+      "hidden": true,
+      "amount": 1
+    }
+  }
+}

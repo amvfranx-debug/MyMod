@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "spider_woman",
+  "version": "${version}",
+  "name": "Spider-Woman: Gwen Stacy",
+  "description": "Palladium addon for Minecraft 1.20.1 with Gwen Stacy powers.",
+  "authors": [
+    "amvfranx-debug"
+  ],
+  "contact": {
+    "sources": "https://github.com/amvfranx-debug/MyMod"
+  },
+  "license": "All Rights Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.amvfranx.spiderwoman.SpiderWomanMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*",
+    "palladium": ">=4.5.10"
+  }
+}
